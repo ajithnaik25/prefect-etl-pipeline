@@ -3,7 +3,7 @@ import requests
 from config.settings import API_URL
 
 
-@task(retries=3, retry_delay_seconds=5)
+@task(name="extract-data", retries=3, retry_delay_seconds=5)
 def extract():
     logger = get_run_logger()
 

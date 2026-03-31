@@ -31,7 +31,7 @@ Extract → Transform → Load
 
 ```bash
 pip install -r requirements.txt
-python flows/api_flow.py
+python -m flows.api_flow
 ```
 
 ## Scheduling

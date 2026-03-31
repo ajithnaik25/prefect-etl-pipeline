@@ -1,7 +1,7 @@
 from prefect import task, get_run_logger
 
 
-@task
+@task(name="transform-data")
 def transform(data):
     logger = get_run_logger()
 

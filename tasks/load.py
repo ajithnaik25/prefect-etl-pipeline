@@ -3,7 +3,7 @@ import pandas as pd
 from config.settings import OUTPUT_PATH
 
 
-@task
+@task(name="load-data")
 def load(data):
     logger = get_run_logger()
 
